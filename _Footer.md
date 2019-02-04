@@ -1,0 +1,1 @@
+This tool is NOT an official product from Ruckus Networks and comes with no guarantee or support.  Bug reports & feature requests are very welcome.
